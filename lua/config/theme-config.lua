@@ -74,9 +74,9 @@ lualine.setup({
         lualine_a = {'mode'},
         lualine_b = {'branch', 'diff', 'diagnostics'},
         lualine_c = {{'filename', path = 1}},
-        --lualine_x = { getTime },
-        lualine_y = {'fileformat'},
-        lualine_z = {'location'}
+        lualine_x = {},
+        lualine_y = {},
+        lualine_z = {}
     },
     --[[tabline = {
         lualine_a = {{
